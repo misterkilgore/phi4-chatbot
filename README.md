@@ -7,9 +7,10 @@ Questo progetto è un'interfaccia di chat basata su Gradio che utilizza il model
 ## Requisiti
 
 - Python 3.8+
-- Conda (opzionale ma consigliato per la gestione dell'ambiente)
+- Conda (consigliato [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main))
 - Accesso a un token di autenticazione per il modello (GitHub token)
 
+Per creare un token, nella home di GitHUB vai nella [sezione token di GitHub](https://github.com/settings/tokens)
 ---
 
 ## Configurazione
@@ -35,17 +36,17 @@ Esegui i seguenti comandi:
 
 ```bash
 conda env create -f environment.yml
-conda activate phi4-chatbot
 ```
 
 ---
 
 ## Avvio dell'applicazione
 
-Per avviare l'interfaccia Gradio esegui:
+Per avviare l'interfaccia Gradio esegui dalla console di Anaconda:
 
 ```bash
-python nome_script.py
+conda activate phi4-chatbot
+python chatbot.py
 ```
 
 L'app sarà disponibile localmente su `http://127.0.0.1:7860`.  
@@ -57,7 +58,7 @@ Se vuoi ottenere un URL pubblico condivisibile, modifica il parametro `share=Tru
 
 - `token.env`: file contenente il token di autenticazione (non incluso nel repository per motivi di sicurezza)
 - `environment.yml`: definizione ambiente Conda con tutte le dipendenze
-- `nome_script.py`: script principale che avvia il chatbot
+- `chatbot.py`: script principale che avvia il chatbot
 
 ---
 
