@@ -1,0 +1,11 @@
+name: phi4-chatbot
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python
+  - pip
+  - pip:
+    - gradio
+    - azure-ai-inference
+    - python-dotenv
