@@ -1,3 +1,6 @@
+# Se utilizzate la piattaforma colab, lanciate il comando "!pip install azure-ai-inference" per installare l'API
+# Ricordatevi di creare il file token.env con un token valido, e di caricarlo sulla VM di colab
+
 from azure.ai.inference import ChatCompletionsClient
 from azure.ai.inference.models import UserMessage
 from azure.core.credentials import AzureKeyCredential
